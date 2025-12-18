@@ -1,0 +1,26 @@
+<!-- personal_blog/templates/personal_blog/article_detail.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ article.title }}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+        a { text-decoration: none; color: #007bff; }
+        a:hover { text-decoration: underline; }
+        h1 { margin-bottom: 10px; }
+        .meta { color: #888; margin-bottom: 20px; }
+        .content { font-size: 1.1em; }
+    </style>
+</head>
+<body>
+    <a href="{% url 'home' %}">&larr; Back to Home</a>
+    <h1>{{ article.title }}</h1>
+    <div class="meta">
+        Published on {{ article.published_at|date:"M d, Y" }}
+    </div>
+    <div class="content">
+        {{ article.content|linebreaks }}
+    </div>
+</body>
+</html>

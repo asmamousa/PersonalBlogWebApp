@@ -54,6 +54,7 @@ def delete_article(request, article_id):
 
 def admin_login(request):
     if request.method == 'POST':
+        # HTML form submission
         username = request.POST.get('username')
         password = request.POST.get('password')
 
